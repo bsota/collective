@@ -72,8 +72,8 @@ Claude will read your project and respond.
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/<org>/building-the-state-of-the-art.git
-   cd building-the-state-of-the-art
+   git clone https://github.com/bsota/collective.git
+   cd collective
    ```
 
 2. Start Claude Code in the repo:

@@ -52,7 +52,7 @@ building-the-state-of-the-art/
 
 ## Community
 
-- **Discord** — Join the community for ongoing discussion between events *(link TBD)*
+- **Discord** — Join the community for ongoing discussion between events: [discord.gg/mk4KwnpD](https://discord.gg/mk4KwnpD)
 - **Luma** — RSVP for upcoming events on the Rally SF calendar *(link TBD)*
 
 ## Who We Are

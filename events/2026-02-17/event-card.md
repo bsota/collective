@@ -11,8 +11,8 @@
 | **Capacity** | ~50 |
 | **Hosts** | Lee Flannery, Everett Kleven |
 | **RSVP** | Rally SF Luma *(link TBD)* |
-| **Discord** | *(link TBD)* |
-| **Repo** | *(link TBD)* |
+| **Discord** | [discord.gg/mk4KwnpD](https://discord.gg/mk4KwnpD) |
+| **Repo** | [github.com/bsota/collective](https://github.com/bsota/collective) |
 
 ---
 
