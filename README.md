@@ -25,7 +25,7 @@ Every event adds to this repository. Over time, it becomes a timeline of how the
 
 If you're attending an event:
 
-1. Clone this repo: `git clone https://github.com/<org>/building-the-state-of-the-art.git`
+1. Clone this repo: `git clone https://github.com/bsota/collective.git`
 2. Check the [Installation Guide](references/installation-guide.md) if you need to set up Claude Code
 3. Browse [References](references/) for canonical documentation
 4. During the event, work from the repo — your Claude Code session will be anchored on the reference materials
