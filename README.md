@@ -53,7 +53,7 @@ building-the-state-of-the-art/
 ## Community
 
 - **Discord** — Join the community for ongoing discussion between events: [discord.gg/mk4KwnpD](https://discord.gg/mk4KwnpD)
-- **Luma** — RSVP for upcoming events on the Rally SF calendar *(link TBD)*
+- **Luma** — RSVP for upcoming events: [lu.ma/6824emxx](https://lu.ma/6824emxx)
 
 ## Who We Are
 
