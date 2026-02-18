@@ -192,11 +192,53 @@ Techniques for managing long sessions:
 | **Compact** | Compress context, preserve key info |
 | **Restore** | Return to a saved checkpoint |
 
-Also: **Interactive** (conversational) vs **Programmatic** (scripted/headless/CI) usage.
+**Interactive** (conversational) — you're in the loop, steering in real time:
+
+```bash
+claude                          # start a session
+claude --resume                 # resume your last session
+claude --model sonnet           # start with a specific model
+claude --allowedTools "Edit,Read,Bash(git *)"  # restrict tools
+```
+
+**Programmatic** (scripted/headless/CI) — no human in the loop:
+
+```bash
+echo "write tests for utils.ts" | claude --print     # one-shot, stdout only
+claude -p "explain this error" --output-format json   # structured output
+claude -p "fix lint" --allowedTools "Edit,Bash(npm run lint)"  # scoped automation
+cat spec.md | claude -p "implement this" > output.txt # pipe in, pipe out
+```
+
+The same agent, two modes. Interactive for exploration. Programmatic for automation and CI.
 
 ---
 
-## Slide 14: The .claude Folder
+## Slide 14: Commands (Slash Commands)
+
+Built-in commands you type directly in the Claude Code prompt:
+
+| Command | What it does |
+|---------|-------------|
+| **/help** | Show available commands and usage info |
+| **/init** | Initialize a CLAUDE.md file for your project |
+| **/compact** | Compress conversation context to free up space |
+| **/clear** | Clear conversation history and start fresh |
+| **/cost** | Show token usage and cost for the current session |
+| **/model** | Switch between Claude models mid-session |
+| **/permissions** | View and manage tool permissions |
+| **/mcp** | Show MCP server status and connected tools |
+| **/memory** | Edit your memory files |
+| **/review** | Review code changes |
+| **/fast** | Toggle fast mode (same model, faster output) |
+| **/think** | Toggle extended thinking |
+| **/vim** | Toggle vim keybindings |
+
+Commands are distinct from tools — they're user-initiated actions that control the session itself.
+
+---
+
+## Slide 15: The .claude Folder
 
 Your project-level Claude Code configuration:
 
@@ -211,29 +253,51 @@ Also contains your session data. This is where your history lives.
 
 ---
 
-## Slide 15: State of the Art — What People Are Doing Right Now
+## Slide 16: State of the Art — What People Are Doing Right Now
 
 **Gastown** — Steve Yegge's advanced patterns
 → https://github.com/steveyegge/gastown
 
 **OpenClaw** — Community-driven agentic terminal project
 
-**Mission Control Interfaces** — Custom dashboards for governing agent work
-→ [Example 1](https://x.com/pbteja1998/status/2019324750724755632)
-→ [Example 2](https://x.com/mark_a_phelps/status/2020308641992016068)
-
-**Session Mining** — The biggest trend: mining previous sessions for learnings and training data
+**Session Mining** — Mining previous sessions for learnings and training data
 → [Thread](https://x.com/avilesrafa/status/2019184992929059137)
 
 **Latest: Fast Mode** — https://code.claude.com/docs/en/fast-mode
 
 ---
 
-## Slide 16: What's Next
+## Slide 17: Current Trends
+
+**Mission Control** — Custom dashboards and interfaces for governing agent work at scale
+→ [Example 1](https://x.com/pbteja1998/status/2019324750724755632)
+→ [Example 2](https://x.com/mark_a_phelps/status/2020308641992016068)
+
+The shift from "use an agent" to "operate a fleet." Mission control is about visibility, coordination, and human governance over parallel agent work.
+
+**Multi-Agent Orchestration** — Apps like **Conductor** for managing multiple agents working in concert
+
+- Assign different agents to different tasks or repos
+- Coordinate handoffs and dependencies between agents
+- Monitor progress across a portfolio of agent sessions
+
+The question is no longer "how do I use one agent well?" but "how do I run many agents at once?"
+
+**RLMs in Agentic Patterns** — Adding Reinforcement Learning Models to agent workflows
+
+- Agents that improve through feedback loops, not just prompts
+- Learning from session outcomes to refine future behavior
+- Blurring the line between static tool-use and adaptive decision-making
+
+This is the frontier: agents that don't just execute — they learn to execute better.
+
+---
+
+## Slide 18: What's Next
 
 Now we want to hear from you.
 
-**Word cloud poll (2 questions):**
+**poll (2 questions):**
 1. What technique are you most excited to learn about?
 2. What technique do you exploit most currently?
 
