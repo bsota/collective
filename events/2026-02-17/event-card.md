@@ -70,49 +70,9 @@ We're collectively building the state of the art of Claude Code. No one of us ha
 
 ## Resources
 
-- [Installation Guide](../../references/installation-guide.md) — Get Claude Code running before the event
+- [Getting Started](../../README.md#getting-started) — Install git, Claude Code, and clone the repo
 - [Glossary](../../references/glossary.md) — Shared vocabulary for the ecosystem
 - [Claude Code Overview](../../references/claude-code-overview.md) — Curated documentation links
-
----
-
-## Tapes: Record & Push Your Sessions
-
-[Tapes](https://tapes.dev) records every Claude Code interaction as content-addressed Merkle DAG nodes in a local SQLite database. During the event we'll run a central tapes server — just push your sessions to it with one command.
-
-### Install
-
-Requires Go 1.25+ and CGO-enabled SQLite:
-
-```bash
-git clone https://github.com/everettVT/tapes.git
-cd tapes
-CGO_ENABLED=1 GOEXPERIMENT=jsonv2 go build -o tapes ./cli/tapes/
-sudo mv tapes /usr/local/bin/tapes
-```
-
-### Record your session
-
-```bash
-tapes start claude
-```
-
-This starts Claude Code through the tapes proxy. Everything you do is recorded locally.
-
-### Push to the collective
-
-The server address will be on the screen at the event. One command:
-
-```bash
-tapes push http://<server-address>:6061
-```
-
-Content-addressing means duplicates are automatically skipped — push as many times as you want. Everyone's sessions merge into one pool that we can explore together:
-
-```bash
-tapes deck --sqlite combined.sqlite
-tapes search --sqlite combined.sqlite "hooks"
-```
 
 ---
 

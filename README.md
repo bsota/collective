@@ -23,23 +23,86 @@ Every event adds to this repository. Over time, it becomes a timeline of how the
 
 ## Getting Started
 
-If you're attending an event:
+Everything below assumes you've never opened a terminal before. If you already have git and Claude Code installed, skip to **Step 3**.
 
-1. Clone this repo: `git clone https://github.com/bsota/collective.git`
-2. Check the [Installation Guide](references/installation-guide.md) if you need to set up Claude Code
-3. Browse [References](references/) for canonical documentation
-4. During the event, work from the repo — your Claude Code session will be anchored on the reference materials
-5. After the session, open a branch and contribute your learnings to the event's `sessions/` folder
+### Step 1: Install Git
+
+<details>
+<summary><strong>macOS</strong></summary>
+
+Install [Homebrew](https://brew.sh) (a package manager for macOS), then use it to install git:
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew install git
+```
+
+</details>
+
+<details>
+<summary><strong>Windows</strong></summary>
+
+Download and install [Git for Windows](https://git-scm.com/downloads/win). Use the default settings during installation. This gives you **Git Bash**, which you'll use as your terminal.
+
+</details>
+
+### Step 2: Install Claude Code
+
+You'll need a [Claude Pro or Max subscription](https://claude.ai/pricing).
+
+<details>
+<summary><strong>macOS — Homebrew (recommended at this event)</strong></summary>
+
+```bash
+brew install --cask claude-code
+```
+
+> Homebrew installations don't auto-update. Run `brew upgrade claude-code` periodically.
+
+</details>
+
+<details>
+<summary><strong>macOS / Linux — Native Install</strong></summary>
+
+This is the [officially recommended method](https://code.claude.com/docs/en/setup) and auto-updates in the background:
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+</details>
+
+<details>
+<summary><strong>Windows PowerShell</strong></summary>
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+</details>
+
+### Step 3: Clone this repo and start Claude Code
+
+```bash
+git clone https://github.com/bsota/collective.git
+cd collective
+claude
+```
+
+On first launch, Claude Code will open a browser window — sign in with your Anthropic account. Once authenticated, you'll see the Claude Code terminal prompt. Your session is now anchored on all the reference materials in this repo.
+
+### Step 4: After the event
+
+Open a branch and contribute your learnings to the event's `sessions/` folder. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## Repo Structure
 
 ```
-building-the-state-of-the-art/
+collective/
 ├── README.md                          # You are here
 ├── CONTRIBUTING.md                    # How to add your learnings
 ├── references/
 │   ├── claude-code-overview.md        # Ecosystem overview + official doc links
-│   ├── installation-guide.md          # Getting set up from scratch
 │   └── glossary.md                    # Shared vocabulary: hooks, tools, plugins, MCP, etc.
 ├── events/
 │   └── 2026-02-17/

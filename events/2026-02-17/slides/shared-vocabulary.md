@@ -97,7 +97,7 @@ You control which tools are allowed via permissions.
 Markdown files that teach Claude how to do something specific.
 
 ```
-.cursor/skills/my-skill/SKILL.md
+.claude/skills/my-skill/SKILL.md
 ```
 
 Examples:

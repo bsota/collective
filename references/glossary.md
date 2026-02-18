@@ -36,7 +36,7 @@ Built-in capabilities that Claude Code can use to interact with your system — 
 - Docs: https://code.claude.com/docs/en/features-overview
 
 ### Skills
-Reusable prompt files (markdown) stored in `.cursor/skills/` or `~/.claude/skills/` that extend Claude's capabilities with domain-specific knowledge, workflows, or patterns. Skills teach Claude how to perform specific tasks.
+Reusable prompt files (markdown) stored in `.claude/skills/` or `~/.claude/skills/` that extend Claude's capabilities with domain-specific knowledge, workflows, or patterns. Skills teach Claude how to perform specific tasks.
 
 - Docs: https://code.claude.com/docs/en/skills
 
