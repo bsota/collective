@@ -48,6 +48,12 @@ A curated map of the Claude Code ecosystem with links to official documentation.
 | **Gastown** | Steve Yegge's advanced Claude Code patterns | https://github.com/steveyegge/gastown |
 | **OpenClaw** | Community-driven agentic terminal project | *(repo link TBD)* |
 
+## Community Guides
+
+| Guide | Description | Link |
+|-------|-------------|------|
+| **The Ultimate Claude Code Guide** | Comprehensive guide covering CLAUDE.md mastery, hooks, skills, subagents, MCP servers, plugins, and advanced workflows like spec-driven development and git worktrees | https://ankitshah009.substack.com/p/the-ultimate-claude-code-guide |
+
 ## Notable Threads & Demos
 
 - [Session mining for learnings and training data](https://x.com/avilesrafa/status/2019184992929059137) — Biggest trend: mining previous sessions for learnings
