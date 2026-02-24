@@ -6,17 +6,21 @@
 
 ---
 
-## Slide 1: Welcome
+## Slide 1: Why We're Here
 
 **Building the State of the Art of Claude Code**
 
-We're collectively building the state of the art.
-No one of us has all the answers.
-Together we'll figure it out.
+This is not a workshop. This is not a lecture.
 
-- Everything tonight gets recorded, transcribed, and saved to the repo
-- This repo grows with every event — your learnings are the content
-- Even if you're brand new, you're a core contributor to what this becomes
+All of us work with AI every day — mostly alone. We don't know what's working for each other. We don't know what we're missing.
+
+Tonight we fix that.
+
+You're going to meet people building with the same tools, share what's working, try something new, and leave with more than you came in with.
+
+We're recording sessions tonight — not for content's sake, but so nobody misses out on what we learn together and in groups. Everything gets captured and shared in the repo and the community.
+
+Even if you just installed Claude Code five minutes ago, you're a core contributor to what this becomes.
 
 ---
 
