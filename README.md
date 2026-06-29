@@ -105,12 +105,19 @@ collective/
 │   ├── claude-code-overview.md        # Ecosystem overview + official doc links
 │   └── glossary.md                    # Shared vocabulary: hooks, tools, plugins, MCP, etc.
 ├── events/
-│   └── 2026-02-17/
+│   ├── 2026-02-17/                    # BSOTA #1: Claude Code Edition
+│   │   ├── event-card.md              # Event metadata and links
+│   │   ├── recap.md                   # Full event recap
+│   │   ├── techniques/               # 10 standalone technique guides
+│   │   ├── slides/                    # Presentation materials
+│   │   ├── recordings/                # Post-event: video, audio, transcriptions
+│   │   └── sessions/                  # Participant learnings from breakout groups
+│   └── 2026-03-17/                    # BSOTA #2: AI Orchestration with Conductor
 │       ├── event-card.md              # Event metadata and links
-│       ├── slides/                    # Presentation materials
-│       │   └── shared-vocabulary.md   # Slide content for the presentation
+│       ├── recap.md                   # Full event recap
+│       ├── techniques/               # 7 standalone technique guides
 │       ├── recordings/                # Post-event: video, audio, transcriptions
-│       └── sessions/                  # Participant learnings from breakout groups
+│       └── sessions/                  # Participant learnings
 ```
 
 ## Community
